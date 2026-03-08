@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey, I’m Mayuresh 😊<br>I’m a computer science student interested in data science and backend development.
+Hey, I’m Mayuresh 😊<br>I’m a computer science student interested in **data science** and **backend development**.
 
 
 ## 🌐 Socials:
